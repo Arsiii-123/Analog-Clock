@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Clock</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="shortcut icon" href="favicon.png" type="image/png"> <!-- ✅ Fix 3 -->
+</head>
+<body>
+    <div class="container">
+        <header class="topbar">
+            <div class="brand">
+                <div class="brand-name">Arslan Dev</div>
+                <div class="brand-tag">Analog Clock</div>
+            </div>
+
+            <div class="readout" aria-label="digital time and date">
+                <div class="readout-time" id="digital-time">--:--:--</div>
+                <div class="readout-date" id="digital-date">---</div>
+            </div>
+
+            <div class="controls">
+                <div class="theme-switch" aria-label="Color theme">
+                    <button class="theme-btn" data-theme="ocean" type="button">Ocean</button>
+                    <button class="theme-btn" data-theme="sunset" type="button">Sunset</button>
+                    <button class="theme-btn" data-theme="forest" type="button">Forest</button>
+                </div>
+                <button class="mode-switch" type="button">Dark Mode</button> <!-- ✅ Fix 1 -->
+            </div>
+        </header>
+
+        <div class="clock">
+            <div class="clock-number" style="--i: 1"><span>1</span></div>   <!-- ✅ Fix 2 -->
+            <div class="clock-number" style="--i: 2"><span>2</span></div>
+            <div class="clock-number" style="--i: 3"><span>3</span></div>
+            <div class="clock-number" style="--i: 4"><span>4</span></div>
+            <div class="clock-number" style="--i: 5"><span>5</span></div>
+            <div class="clock-number" style="--i: 6"><span>6</span></div>
+            <div class="clock-number" style="--i: 7"><span>7</span></div>
+            <div class="clock-number" style="--i: 8"><span>8</span></div>
+            <div class="clock-number" style="--i: 9"><span>9</span></div>
+            <div class="clock-number" style="--i: 10"><span>10</span></div>
+            <div class="clock-number" style="--i: 11"><span>11</span></div>
+            <div class="clock-number" style="--i: 12"><span>12</span></div>
+            <div class="indicator">
+                <span class="hand hour"></span>
+                <span class="hand minute"></span>
+                <span class="hand second"></span>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
